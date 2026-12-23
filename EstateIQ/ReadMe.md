@@ -1,6 +1,8 @@
 # EstateIQ — House Price Prediction
 
 An end-to-end Machine Learning project that predicts house prices using property features. Built with Python, Scikit-learn and Streamlit, featuring an interactive web application with a premium dark interface.
+<img width="1502" height="802" alt="image" src="https://github.com/user-attachments/assets/81716792-fd45-4638-a2ae-43fe2ec0b969" />
+
 
 ## Project Overview
 
